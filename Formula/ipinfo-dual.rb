@@ -7,22 +7,22 @@ class IpinfoDual < Formula
   on_macos do
     on_arm do
       url "https://github.com/xiaoxizi-lyx/cli/releases/download/ipinfo-3.3.4-dual/ipinfo_3.3.4-dual_darwin_arm64.tar.gz"
-      sha256 "1f91b5f7a2609bdf326d6f6f9b7bf38f78939a5720d7c6679fc13ac48781d8af"
+      sha256 "65341650016a0d65601253eae4874da37599ae4ba0c9383a086b33bb5c94fc84"
     end
     on_intel do
       url "https://github.com/xiaoxizi-lyx/cli/releases/download/ipinfo-3.3.4-dual/ipinfo_3.3.4-dual_darwin_amd64.tar.gz"
-      sha256 "e9e0bf513a04472f297e1ce9b589f83382794e1876d5d1ba3ad7b804731b6b14"
+      sha256 "f47faab0c54079d5a1c76a77e3996565ef175e71820c729487423849ecff0c76"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/xiaoxizi-lyx/cli/releases/download/ipinfo-3.3.4-dual/ipinfo_3.3.4-dual_linux_arm64.tar.gz"
-      sha256 "608a669a44fe16082ea16f2b7dfd752a5b1733a44900fbbe6384e2d8bd7e3dfc"
+      sha256 "65b2bd00d25a8689a8553247aae1ff65bb805804408913a6b293693d6091024b"
     end
     on_intel do
       url "https://github.com/xiaoxizi-lyx/cli/releases/download/ipinfo-3.3.4-dual/ipinfo_3.3.4-dual_linux_amd64.tar.gz"
-      sha256 "9b9f62fa4d22df36c4115fe965e596685ba2141ab346883feeeaa7b1f8208c1e"
+      sha256 "966798b86670327d703a23e8711cce2a1f1b68b7dbda07d9a7d6df8c3cd3bf65"
     end
   end
 
